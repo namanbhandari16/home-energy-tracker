@@ -1,0 +1,11 @@
+### POST request to example server
+POST http://localhost:8082/api/v1/ingestion
+Content-Type: application/json
+
+{
+  "deviceId": 3,
+  "energyConsumed": "0.033",
+  "timestamp": "2025-12-01T23:18:21+00:00"
+}
+
+###

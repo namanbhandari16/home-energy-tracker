@@ -1,0 +1,15 @@
+### POST request to example server
+
+POST http://localhost:8080/api/v1/user
+Content-Type: application/json
+
+{
+  "name": "Jane",
+  "surname": "Doe",
+  "email": "email@email.com",
+  "address": "address",
+  "alerting": false,
+  "energyAlertingThreshold": 0
+}
+
+###

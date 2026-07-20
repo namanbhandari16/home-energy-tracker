@@ -1,0 +1,9 @@
+### GET request to example server
+
+GET http://localhost:8081/api/v1/device/5
+###
+
+GET http://localhost:8081/api/v1/device/user/1
+
+
+###

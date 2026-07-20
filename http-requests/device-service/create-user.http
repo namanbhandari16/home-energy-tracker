@@ -1,0 +1,13 @@
+### POST request to example server
+
+POST http://localhost:8081/api/v1/device/create
+Content-Type: application/json
+
+{
+  "name": "Dev2",
+  "type": "DOORBELL",
+  "location": "Room",
+  "userId": 1
+}
+
+###
